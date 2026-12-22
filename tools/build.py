@@ -44,10 +44,7 @@ MENU = [
 ]
 
 EVENTS = [
-    ("Sat", "May", "16", "Spring Street Fair", "Downtown main street", "11:00 AM – 6:00 PM"),
-    ("Sun", "Jun", "7", "Church Feast &amp; Carnival", "Church grounds", "5:00 PM – 10:00 PM"),
-    ("Sat", "Jun", "27", "Summer Block Party", "Town park", "12:00 PM – 5:00 PM"),
-    ("Fri", "Jul", "3", "Fourth of July Fair", "Fairgrounds", "4:00 PM – 10:00 PM"),
+    ("Thu", "Dec", "31", "Midnight on Main", "Main Street, Patchogue, NY", "6:00 PM – 8:00 PM"),
 ]
 
 def menu_html():
@@ -317,7 +314,6 @@ page = f"""<!DOCTYPE html>
     <ul class="events">
 {events_html()}
     </ul>
-    <p class="note"><strong>Demo note:</strong> these are sample dates. On the live site, Joe can add and remove event dates himself from his phone, so customers always know where to find you.</p>
     <div class="ig-row">
       <a class="btn btn-red" href="{IG}" target="_blank" rel="noopener noreferrer">Follow @emilysapplepuffs</a>
       <span class="sub">for same-day updates and specials</span>
